@@ -65,7 +65,7 @@ If you're interested, go take a look at https://github.com/misenhower/splatoon3.
 
 **Join our server!**
 
-> https://discord.gg/ST2XwgM3jA
+> (https://discord.gg/atS7zwtxp
 
 We need contributors and helpers, so, help if you don't mind!
 
